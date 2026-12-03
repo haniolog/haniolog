@@ -22,4 +22,7 @@
 日々の経験や学びを記録し、ガーデニングの知識を深めていきます。
 
 ## 更新
-- ガーデンデザインにおける小道の配置と動線計画  https://haniolog.hatenablog.com/entry/2026/11/27/095211 
+- ガーデンデザインにおける小道の配置と動線計画  https://haniolog.hatenablog.com/entry/2026/11/27/095211
+
+- ロックガーデンのつくり方 ― 石と草花が調和する庭の魅力
+https://note.com/haniolog/n/n4f8c66560c9d
