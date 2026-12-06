@@ -26,3 +26,5 @@
 
 - ロックガーデンのつくり方 ― 石と草花が調和する庭の魅力
 https://note.com/haniolog/n/n4f8c66560c9d
+
+- 花を長く楽しむためのガーデニング ― 花がら摘みと切り戻しの基本https://youtube.com/shorts/y7nyuXyoyNw?si=pIJ2vUeJHobM_Gkc
