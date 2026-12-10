@@ -24,7 +24,7 @@
 ## 更新
 - ガーデンデザインにおける小道の配置と動線計画  https://haniolog.hatenablog.com/entry/2026/11/27/095211
 
-- ロックガーデンのつくり方 ― 石と草花が調和する庭の魅力
-https://note.com/haniolog/n/n4f8c66560c9d
+- 寄せ植えの楽しみ方 ― 植物の組み合わせから考える小さなガーデンデザイン
+https://note.com/haniolog/n/nbcddebfa5cd7?sub_rt=share_pb
 
 - 花を長く楽しむためのガーデニング ― 花がら摘みと切り戻しの基本https://youtube.com/shorts/y7nyuXyoyNw?si=pIJ2vUeJHobM_Gkc
