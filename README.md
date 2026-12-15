@@ -28,3 +28,6 @@
 https://note.com/haniolog/n/nbcddebfa5cd7?sub_rt=share_pb
 
 - 花を長く楽しむためのガーデニング ― 花がら摘みと切り戻しの基本https://youtube.com/shorts/y7nyuXyoyNw?si=pIJ2vUeJHobM_Gkc
+
+- バラのある庭づくり ― 品種選びと栽培管理、ガーデンデザインの基本
+https://note.com/haniolog/n/n47ed1640040d?sub_rt=share_b,
