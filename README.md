@@ -31,3 +31,8 @@ https://note.com/haniolog/n/nbcddebfa5cd7?sub_rt=share_pb
 
 - バラのある庭づくり ― 品種選びと栽培管理、ガーデンデザインの基本
 https://note.com/haniolog/n/n47ed1640040d?sub_rt=share_b
+
+- 美しい花壇をつくるために大切なこと ― 植物の選び方とガーデンデザイン
+https://x.com/haniolog/status/2134071018876813823?a=4xgOlBj0wzEliSNUrdk&s=19
+
+
